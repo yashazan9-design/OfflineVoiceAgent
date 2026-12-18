@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">OfflineVoiceAgent</string>
+    <string name="accessibility_service_label">OfflineVoiceAgent Screen Control</string>
+    <string name="accessibility_service_description">Voice commands se screen par tap karne, scroll karne, aur apps control karne ke liye.</string>
+</resources>
